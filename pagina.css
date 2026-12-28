@@ -1,0 +1,159 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family:inria-serif;
+    color: #111;
+}
+
+header {
+    margin: 25px 15px;
+    padding: 15px 35px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    box-shadow: 3px 3px 5px #ccc;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h2 {
+    font-size: 21px;
+}
+
+header a {
+    margin-left: 35px;
+    text-decoration: none;
+    color: #111;
+    font-size: 18px;
+}
+
+header .entrar,
+button {
+    background: #b9824b;
+    color: white;
+    padding: 13px 20px;
+    border: none;
+    border-radius: 10px;
+}
+
+.principal {
+    margin: 0 23px;
+    display: flex;
+    height: 285px;
+}
+
+.texto {
+    background: #f5efdf;
+    width: 62%;
+    padding: 20px 28px;
+}
+
+.texto h1 {
+    font-size: 32px;
+    font-weight: normal;
+}
+
+.texto p {
+    font-size: 20px;
+    margin-bottom: 25px;
+}
+
+.principal img {
+    width: 38%;
+    object-fit: cover;
+}
+
+.pesquisa {
+    display: flex;
+    gap: 10px;
+    background: white;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.pesquisa input {
+    width: 41%;
+    padding: 12px 5px;
+    border: none;
+    font-size: 16px;
+}
+
+button {
+    font-size: 17px;
+    cursor: pointer;
+}
+
+.casas {
+    margin: 35px 4%;
+}
+
+.casas h2 {
+    font-size: 23px;
+    font-weight: normal;
+    margin-bottom: 18px;
+}
+
+.casas h2 a {
+    float: right;
+    color: #b9824b;
+    text-decoration: none;
+}
+
+.lista {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px 35px;
+}
+
+.card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.card p,
+.card h3,
+.card span {
+    font-size: 17px;
+    margin: 4px;
+}
+
+.card h3 {
+    font-weight: normal;
+}
+
+.card span {
+    color: #b9824b;
+}
+
+footer {
+    margin: 25px 4%;
+    padding: 20px;
+    border: 1px solid #ddd;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+footer h2 {
+    font-size: 20px;
+}
+
+footer a {
+    text-decoration: none;
+    color: #111;
+}
+
+footer p {
+    font-size: 14px;
+}
+
+footer{
+    background-color:#f5efdf;
+}

@@ -1,0 +1,226 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: inria serif;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: white;
+    color: black;
+}
+
+
+.cabecalho {
+    height: 100px;
+    margin: 18px;
+    padding: 20px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border: 1px solid #ddd;
+    box-shadow: 2px 3px 5px #ccc;
+}
+
+.logo img {
+    width: 220px;
+}
+
+.links {
+    display: flex;
+    align-items: center;
+    gap: 70px;
+}
+
+.links a {
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+}
+
+.perfil {
+    background: #b88952;
+    color: white;
+    padding: 20px 30px;
+    border-radius: 15px;
+    font-size: 30px;
+}
+
+
+.caminho {
+    margin: 50px 43px 18px;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    font-size: 19px;
+}
+
+.caminho a {
+    text-decoration: none;
+    color: black;
+}
+
+.caminho .ativo {
+    color: #b88952;
+}
+
+.conteudo {
+    display: flex;
+    gap: 12px;
+    margin: 0 40px;
+}
+
+.esquerda {
+    width: 64%;
+}
+
+.imagens {
+    display: flex;
+    gap: 12px;
+    height: 395px;
+}
+
+.imagem-principal {
+    width: 65%;
+    position: relative;
+}
+
+.imagem-principal img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.local {
+    position: absolute;
+    top: 15px;
+    left: 10px;
+    background: white;
+    padding: 12px;
+    border-radius: 10px;
+}
+
+.outras-imagens {
+    width: 35%;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.outras-imagens img {
+    width: 100%;
+    height: 50%;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+
+h1 {
+    font-size: 30px;
+    font-weight: normal;
+    margin-top: 12px;
+}
+
+.localizacao {
+    font-size: 22px;
+    margin: 5px 0 12px;
+}
+
+h2 {
+    font-size: 28px;
+    font-weight: normal;
+    margin-bottom: 5px;
+}
+
+.descricao {
+    font-size: 23px;
+    line-height: 28px;
+    max-width: 580px;
+    margin-bottom: 5px;
+}
+
+
+.comodidades {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    margin-top: 15px;
+}
+
+.comodidades div {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.comodidades span {
+    font-size: 30px;
+}
+
+.comodidades p {
+    font-size: 18px;
+}
+
+
+.direita {
+    width: 36%;
+    margin-top: 405px;
+}
+
+.preco {
+    padding: 22px 30px;
+    border: 1px solid #ddd;
+    color: #b88952;
+    font-size: 32px;
+}
+
+button {
+    width: 100%;
+    border: none;
+    background: #b88952;
+    color: white;
+    font-size: 20px;
+    padding: 25px;
+    margin-top: 5px;
+    cursor: pointer;
+}
+
+.visita {
+    margin-top: 0;
+}
+
+.pagar {
+    border-radius: 0 0 5px 5px;
+}
+
+
+.rodape {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 35px 40px 15px;
+}
+
+.rodape-links {
+    display: flex;
+    gap: 45px;
+}
+
+.rodape-links a {
+    text-decoration: none;
+    color: black;
+    font-size: 19px;
+}
+
+.redes p {
+    font-size: 19px;
+    margin-bottom: 15px;
+}
+
+.redes span {
+    font-size: 16px;
+    margin-right: 8px;
+}

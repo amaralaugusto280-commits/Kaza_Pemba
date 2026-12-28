@@ -1,0 +1,141 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: white;
+    color: black;
+}
+
+
+.cabecalho {
+    width: 97%;
+    height: 90px;
+    margin: 15px auto;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    box-shadow: 0 3px 4px #bbb;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 12px 0 40px;
+}
+
+.logo img {
+    width: 290px;
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 85px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: black;
+    font-size: 22px;
+}
+
+.menu a:nth-child(2) {
+    color: #b58a5c;
+}
+
+.perfil {
+    width: 90px;
+    height: 53px;
+    background-color: #b58a5c;
+    color: white !important;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 35px !important;
+}
+
+
+.caminho {
+    margin: 55px 0 0 20px;
+    display: flex;
+    gap: 12px;
+    font-size: 22px;
+}
+
+.caminho a {
+    text-decoration: none;
+    color: black;
+}
+
+.caminho a:last-child {
+    color: #b58a5c;
+}
+
+
+.titulo {
+    margin: 12px 60px 0;
+}
+
+.titulo h1 {
+    font-size: 30px;
+    font-weight: normal;
+    margin-bottom: 12px;
+}
+
+.titulo p {
+    font-size: 22px;
+    color: #888;
+}
+
+
+.documentos {
+    width: 76%;
+    height: 550px;
+    margin: 47px auto;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    box-shadow: 0 3px 4px #bbb;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding: 10px 30px;
+    column-gap: 120px;
+    row-gap: 55px;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.campo label {
+    font-size: 22px;
+}
+
+.campo input {
+    width: 100%;
+    height: 160px;
+    border: 1px solid #b58a5c;
+    border-radius: 5px;
+    cursor: pointer;
+    color: transparent;
+}
+
+
+.voltar {
+    margin: 265px 0 30px 28px;
+}
+
+.voltar button {
+    width: 98px;
+    height: 44px;
+    background-color: white;
+    border: 1px solid #b58a5c;
+    border-radius: 5px;
+    font-size: 21px;
+    cursor: pointer;
+    box-shadow: 0 3px 4px #bbb;
+}

@@ -1,0 +1,226 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: white;
+    color: black;
+}
+
+
+.cabecalho {
+    width: 97%;
+    height: 100px;
+    margin: 22px auto;
+    border: 1px solid #ddd;
+    border-radius: 13px;
+    box-shadow: 0px 3px 4px #bbb;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 32px 0 45px;
+}
+
+.logo img {
+    width: 290px;
+    height: auto;
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 75px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: black;
+    font-size: 24px;
+}
+
+.menu a:nth-child(2) {
+    color: #b58a5c;
+}
+
+.perfil {
+    background-color: #b58a5c;
+    color: white !important;
+    width: 100px;
+    height: 60px;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 38px !important;
+}
+
+/* Caminho */
+.caminho {
+    margin: 55px 0 0 44px;
+    display: flex;
+    gap: 12px;
+    font-size: 24px;
+}
+
+.caminho a {
+    text-decoration: none;
+    color: black;
+}
+
+.caminho a:last-child {
+    color: #b58a5c;
+}
+
+/* Conteúdo */
+.conteudo {
+    margin: 36px 5.5%;
+}
+
+.titulo h1 {
+    font-size: 32px;
+    font-weight: normal;
+    margin-bottom: 14px;
+}
+
+.titulo p {
+    color: #888;
+    font-size: 20px;
+}
+
+/* Parte principal */
+.principal {
+    display: flex;
+    align-items: flex-start;
+}
+
+.descricao {
+    width: 40%;
+    padding-top: 0;
+    font-size: 20px;
+    line-height: 25px;
+}
+
+.envio {
+    width: 380px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Área das fotografias */
+.area-fotos {
+    width: 380px;
+    height: 203px;
+    background-color: #e7e7e7;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.icone {
+    width: 120px;
+    height: 113px;
+    background-color: #c5a078;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 23px;
+}
+
+.icone span {
+    font-size: 43px;
+    color: black;
+}
+
+.area-fotos p {
+    font-size: 23px;
+}
+
+#fotos {
+    display: none;
+}
+
+/* Preço */
+.preco {
+    width: 380px;
+    height: 55px;
+    margin-top: 14px;
+    border: 1px solid #b58a5c;
+    border-radius: 8px;
+    box-shadow: 0px 3px 4px #bbb;
+    text-align: center;
+    font-size: 22px;
+    outline: none;
+}
+
+.preco::placeholder {
+    color: #bbb;
+}
+
+/* Botão enviar */
+.enviar {
+    width: 380px;
+    height: 62px;
+    margin-top: 88px;
+    background-color: #b58a5c;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 23px;
+    cursor: pointer;
+    box-shadow: 0px 3px 4px #bbb;
+}
+
+.enviar:hover {
+    background-color: #a47a4f;
+}
+
+/* Aviso */
+.aviso {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin: 120px 0 0 47px;
+}
+
+.aviso span {
+    width: 34px;
+    height: 34px;
+    border: 2px solid #e65b45;
+    color: #e65b45;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+}
+
+.aviso p {
+    font-size: 23px;
+}
+
+/* Botão voltar */
+.voltar {
+    margin: 35px 0 30px 14px;
+}
+
+.voltar button {
+    width: 104px;
+    height: 44px;
+    background-color: white;
+    border: 1px solid #b58a5c;
+    border-radius: 5px;
+    font-size: 22px;
+    cursor: pointer;
+    box-shadow: 0px 3px 4px #bbb;
+}
